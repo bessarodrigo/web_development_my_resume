@@ -1,0 +1,94 @@
+/* ===== ESTILOS GERAIS ===== */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  margin: 0px;
+  padding: 20px;
+  background: #f4f4f9; /* fundo claro */
+}
+
+.container {
+  /* Caixa principal que envolve todo o currículo */
+  max-width: 800px;
+  margin: auto;
+  background: #fff;
+  padding: 20px 40px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* ===== TOPO: Nome ===== */
+h1 {
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+/* ===== TOPO: Informações Pessoais (2 colunas) ===== */
+.info-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* duas colunas iguais */
+  gap: 20px; /* espaço entre colunas */
+  max-width: 800px;
+  margin: 20px auto;
+}
+
+.info-container ul {
+  list-style: none; /* remove bolinhas */
+  padding: 0;
+}
+
+.info-container li {
+  margin-bottom: 8px;
+}
+
+.info-container a {
+  color: #0073e669; /* links com cor mais suave */
+  text-decoration: none;
+}
+
+.info-container a:hover {
+  text-decoration: underline; /* efeito hover nos links */
+}
+
+/* ===== SEÇÕES (Objetivo, Formação, Experiência, etc.) ===== */
+h2 {
+  border-bottom: 2px solid #000;
+  padding-bottom: 5px;
+  margin-top: 25px;
+}
+
+p {
+  margin: 5px 0;
+}
+
+/* ===== LISTAS PADRÃO (Cursos, Habilidades) ===== */
+ul {
+  list-style-type: disc; /* garante as bolinhas */
+  margin-left: 20px;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+/* ===== LISTAS DETALHADAS (Formação Acadêmica / Experiência) ===== */
+.item-list li {
+  margin-bottom: 12px;
+}
+
+.item-title {
+  display: block;
+  font-weight: bold; /* Curso ou Cargo */
+}
+
+.item-subtitle {
+  display: block;
+  font-style: italic; /* Instituição ou Empresa */
+  color: #555;
+}
+
+.item-period {
+  display: block;
+  color: #0073e6; /* Período */
+  font-size: 0.9em;
+}
